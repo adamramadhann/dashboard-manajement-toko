@@ -5,7 +5,7 @@ import HeaderBar from '../components/Header'
 
 const DashboardLayout = () => {
   return (
-    <div className='w-screen h-screen flex' >
+    <div className='w-screen min-h-screen flex' >
         {/* siebar */}
         <Sidebar/>
 
