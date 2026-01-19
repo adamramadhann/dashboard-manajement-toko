@@ -2,6 +2,7 @@ import {
     ContainerOutlined,
     DesktopOutlined,
     PieChartOutlined,
+    StockOutlined,
   } from "@ant-design/icons";
   import { Button, Menu } from "antd";
   import React, { useState } from "react";
@@ -14,8 +15,9 @@ import { useLocation, useNavigate } from "react-router-dom";
   
     const items = [
       { key: "/", icon: <PieChartOutlined />, label: "Dashboard" },
-      { key: "/product", icon: <DesktopOutlined />, label: "Monitoring" },
-      { key: "/profile", icon: <ContainerOutlined />, label: "Reports" },
+      { key: "/product", icon: <DesktopOutlined />, label: "product stock" },
+      { key: "/sales", icon: <StockOutlined />, label: "stock" },
+      { key: "/profile", icon: <ContainerOutlined />, label: "Profile" },
     ];
   
     return (
@@ -29,7 +31,7 @@ import { useLocation, useNavigate } from "react-router-dom";
         {/* Header / Logo */}
         <div className="h-16 flex items-center justify-between px-4 border-b border-white/10">
           {!collapsed && (
-            <span className="text-lg font-semibold">Dashboard</span>
+            <span className="text-lg font-semibold">Ghania Toko</span>
           )}
   
           <Button
